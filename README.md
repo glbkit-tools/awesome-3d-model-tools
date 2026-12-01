@@ -526,6 +526,16 @@ Professional software for converting CAD and 3D formats.
 - **Platform:** Windows, macOS, Linux
 - **Best For:** CAD & Engineering Format Conversion
 
+### Grab3D 3D Converter
+
+Browser-based converter from GLB, glTF, FBX, OBJ, STL, PLY, 3MF and DAE to GLB, glTF, OBJ, STL, PLY or USDZ, with unit, up axis and origin options. Files are converted locally in the browser.
+
+- **Website:** https://grab3d.com/tools/3d-converter/
+- **License:** Proprietary, free to use
+- **Platform:** Web
+- **Pricing:** Free
+- **Best For:** FBX / OBJ / STL to GLB Conversion, STL for 3D Printing
+
 ## Editors
 
 ### Gestaltor
