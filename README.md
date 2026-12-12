@@ -413,6 +413,17 @@ Built-in tools for mesh cleanup, decimation, texture optimization, and export pr
 - **Platform:** Windows, macOS, Linux
 - **Best For:** Manual Optimization, Asset Cleanup
 
+### XPRTIX 3D
+
+Free browser-based tool for inspecting and optimizing GLB/glTF models, including finding the heaviest parts, removing hidden geometry and fitting models to mobile budgets.
+
+- **Website:** https://xprtix.com/3d/optimize-glb-for-mobile
+- **Cost:** Free
+- **Platform:** Web
+- **Processing:** Browser-based, files are not uploaded
+- **Formats:** GLB, glTF, OBJ, STL, PLY
+- **Best For:** Finding what makes a model heavy, Meshopt/Draco compression, Mobile budgets
+
 ## Compression
 
 ### Draco
