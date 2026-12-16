@@ -188,6 +188,16 @@ Browser-first toolkit for creating interactive 3D web applications from Blender 
 - **Platform:** Web
 - **Best For:** Interactive Experiences, Product Configurators, Web Applications
 
+### Voxel3D Free 3D Hosting
+
+Browser-based hosting for self-contained GLB files, with a shareable interactive preview and a download link for the original model.
+
+- **Website:** https://voxel3d.app/en/account?panel=hosting
+- **Platform:** Web
+- **Formats:** GLB 2.0
+- **Pricing:** Free hosting with limits; no account required for guest uploads
+- **Best For:** Sharing a GLB with teammates or clients without asking them to install a viewer
+
 ---
 
 ## Desktop Viewers
