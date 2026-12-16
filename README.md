@@ -528,6 +528,17 @@ Professional software for converting CAD and 3D formats.
 
 ## Editors
 
+### CADground
+
+Open-source local browser workspace for inspecting real-world scans, measuring geometry and reconstructing editable CAD with AI agents.
+
+- **Website:** https://cadground.ai/
+- **GitHub:** https://github.com/flatlogic/cadground
+- **License:** GPL-3.0-only
+- **Platform:** Browser with a local Node.js 24 server
+- **Pricing:** Free open-source editor; agent model access is separate
+- **Best For:** GLB scan inspection, measurements, scan-to-CAD reconstruction
+
 ### Gestaltor
 
 Professional editor designed for glTF and GLB assets with validation and material editing.
