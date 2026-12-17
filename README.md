@@ -110,6 +110,18 @@ Browser-based 3D toolkit for viewing, inspecting, analyzing, and capturing 3D mo
 - **Formats:** GLB, glTF, OBJ, STL, PLY, FBX, ZIP
 - **Best For:** 3D model inspection, browser-based viewing, screenshots, and asset workflows
 
+### DevXR Studio Free GLB Viewer
+
+Preview GLB exports locally and inspect materials, wireframes and animation clips without an account.
+
+- **Website:** https://studio.devxr.fr/tools/free-glb-viewer
+- **GitHub:** No public repository
+- **License:** Proprietary
+- **Platform:** Web (WebGL 2)
+- **Pricing:** Free local preview, optional Studio account for hosting
+- **Formats:** Self-contained GLB 2.0 up to 25 MB
+- **Best For:** Checking a Blender export before delivery
+
 ### Don McCurdy glTF Viewer
 
 Lightweight online glTF viewer built with Three.js for inspecting models, materials, animations, and lighting.
