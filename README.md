@@ -356,6 +356,15 @@ Scene inspector for debugging meshes, materials, textures, cameras, lights, and 
 - **Platform:** Web
 - **Best For:** Scene Debugging, Material Inspection, Performance Analysis
 
+### MeshPrepLab GLB Analyzer
+
+Inspects stored triangles and embedded images in GLB files locally and exports CSV and JSON reports.
+
+- **Website:** https://meshpreplab.com/glb-analyzer/
+- **Platform:** Web
+- **Pricing:** Free
+- **Best For:** GLB inspection, geometry counts, embedded image checks
+
 ### Three.js Inspector Tools
 
 Developer tools and debugging utilities for inspecting Three.js scenes, meshes, materials, textures, cameras, and rendering performance.
