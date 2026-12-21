@@ -547,6 +547,17 @@ Official browser-based editor for creating, importing, and editing Three.js scen
 - **Platform:** Web
 - **Best For:** Scene Editing, Three.js Development
 
+### Seele AI
+
+Edit the geometry and materials of a generated 3D model before exporting it as a GLB.
+
+- **Website:** https://www.seeles.ai/3d-generator
+- **GitHub:** N/A (hosted service)
+- **License:** Proprietary
+- **Platform:** Web
+- **Pricing:** Freemium
+- **Best For:** Mesh and material editing for game assets
+
 ### PlayCanvas Editor
 
 Cloud-based visual editor for building interactive WebGL experiences and games.
