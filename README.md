@@ -557,6 +557,17 @@ Cloud-based visual editor for building interactive WebGL experiences and games.
 - **Platform:** Web
 - **Best For:** Interactive 3D Applications
 
+### PolyFlora
+
+Open-source browser editor for procedural flowers, succulents and orchids, with GLB export at four levels of detail.
+
+- **Website:** https://henry-luo.github.io/polyflora/
+- **GitHub:** https://github.com/henry-luo/polyflora
+- **License:** MIT
+- **Platform:** Web
+- **Pricing:** Free
+- **Best For:** Procedural Plants, glTF/GLB Export
+
 ---
 
 ## Libraries & SDKs
