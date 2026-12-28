@@ -356,6 +356,17 @@ Scene inspector for debugging meshes, materials, textures, cameras, lights, and 
 - **Platform:** Web
 - **Best For:** Scene Debugging, Material Inspection, Performance Analysis
 
+### Horrd GLB Triangle Counter
+
+Counts triangles in distinct meshes and across the default scene of a local GLB file.
+
+- **Website:** https://naurunnahansa.github.io/horrd-plugin/glb-counter/
+- **GitHub:** https://github.com/naurunnahansa/horrd-plugin/tree/main/docs/glb-counter
+- **License:** MIT
+- **Platform:** Web
+- **Pricing:** Free
+- **Best For:** Triangle Budgets, Mesh Reuse
+
 ### Three.js Inspector Tools
 
 Developer tools and debugging utilities for inspecting Three.js scenes, meshes, materials, textures, cameras, and rendering performance.
