@@ -394,6 +394,17 @@ Mesh optimization library designed to improve rendering performance and compress
 - **Platform:** C++, JavaScript, WASM
 - **Best For:** Vertex Optimization, LOD Generation, Runtime Performance
 
+### MeshPilot
+
+Browser workbench for comparing simplified static OBJ, GLB and glTF meshes and exporting geometry-only OBJ copies.
+
+- **Website:** https://maisamakife1-ai.github.io/obj-preflight/
+- **GitHub:** https://github.com/maisamakife1-ai/obj-preflight
+- **License:** MIT
+- **Platform:** Web
+- **Pricing:** Free
+- **Best For:** Triangle Budgets, Mesh Simplification, LOD Generation
+
 ### gltfpack
 
 High-performance glTF optimizer built on Meshoptimizer.
