@@ -487,6 +487,17 @@ Converting and editing tools help developers transform 3D assets between differe
 
 ## Converters
 
+### Indie 3D GLB Draco Kit
+
+MIT-licensed CLI and Blender 4.x add-on for batch GLB Draco compression, WebP texture resizing, and triangle-budget validation for Godot 4, Unity, Unreal Engine, and Three.js (plus companion browser converters at Almighty).
+
+- **Website:** https://founden-bot.github.io/indie-3d-glb-draco-kit/
+- **GitHub:** https://github.com/founden-bot/indie-3d-glb-draco-kit
+- **License:** MIT
+- **Platform:** Node.js CLI, Blender 4.x Add-on, Web
+- **Best For:** Batch GLB Draco Compression & Game Engine Prep
+
+
 ### obj2gltf
 
 Command-line tool for converting OBJ models into glTF and GLB formats.
