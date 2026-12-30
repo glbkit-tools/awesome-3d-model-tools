@@ -327,6 +327,17 @@ Inspection tools for analyzing model statistics, geometry, textures, materials, 
 - **Platform:** CLI, Node.js
 - **Best For:** Model Analysis, Asset Inspection, Optimization
 
+### GLB Budget by Voythia
+
+Experimental browser and Node.js asset-budget preflight for checking GLB file size, estimated triangle counts, and embedded image bytes against configurable limits, locally without upload; not a full glTF validator.
+
+- **Website:** https://voythia.com/outils/glb-budget/web/index.html
+- **GitHub:** https://github.com/Jambenni/voythia-glb-budget
+- **License:** MIT
+- **Platform:** Web, CLI, Node.js 20+
+- **Pricing:** Free
+- **Best For:** Static Asset Inspection, Asset Budget Checks, Preflight Before Deployment
+
 ### glTF Report
 
 Interactive web-based analyzer for generating reports about glTF and GLB assets.
