@@ -337,6 +337,17 @@ Interactive web-based analyzer for generating reports about glTF and GLB assets.
 - **Platform:** Web
 - **Best For:** Performance Analysis, Asset Reports, Model Statistics
 
+### GLB Budget by Voythia
+
+Local, static preflight for binary glTF (GLB) assets, with configurable file-size, triangle-estimate and embedded-image budgets. It is not a full specification validator or a GPU profiler.
+
+- **Website:** https://voythia.com/outils/glb-budget/web/index.html
+- **GitHub:** https://github.com/Jambenni/voythia-glb-budget
+- **License:** MIT
+- **Platform:** Web, CLI, Node.js
+- **Pricing:** Free
+- **Best For:** Asset Budget Checks, Static Inspection, CI/CD Preflight
+
 ### Gestaltor Validation
 
 Validation and inspection tools for glTF and GLB assets.
