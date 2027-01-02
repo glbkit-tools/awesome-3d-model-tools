@@ -613,6 +613,17 @@ Open-source 3D engine for games, simulations, visualization, and WebXR experienc
 - **Platform:** Web
 - **Best For:** Games, Simulations, AR/VR, Product Configurators
 
+### Space3d
+
+Rust game engine that imports glTF and GLB meshes, materials, and scene hierarchies.
+
+- **Website:** https://space3d.dev/
+- **GitHub:** https://github.com/SpaceCorps/Space3d
+- **License:** Apache-2.0
+- **Platform:** Windows, macOS, Linux, Web, Android, iOS
+- **Pricing:** Free
+- **Best For:** Building game levels from glTF assets
+
 ### glTF Transform
 
 SDK and CLI for editing, validating, optimizing, compressing, and transforming glTF and GLB assets.
